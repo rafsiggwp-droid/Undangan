@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rafsi & Ulfa Wedding</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fff1e6, #fde2e4);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* Card utama */
+.card {
+    background: #ffffff;
+    margin: 50px auto;
+    padding: 40px 25px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    animation: fadeUp 1.5s ease;
+}
+
+/* Judul */
+h1 {
+    font-size: 2.8em;
+    color: #b76e79;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #c89b3c;
+    letter-spacing: 2px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Kartun */
+.cartoon {
+    font-size: 4em;
+    margin: 15px 0;
+    animation: sway 2s ease-in-out infinite;
+}
+
+/* Tombol */
+button {
+    background: linear-gradient(135deg, #c89b3c, #e6c87a);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+/* Animasi */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sway {
+    0%,100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+}
+
+/* Hati */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: #e63946;
+    font-size: 18px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="cartoon">🐻💍🐻</div>
+
+    <h1>Rafsi & Ulfa</h1>
+    <h2>WEDDING INVITATION</h2>
+
+    <p>
+        Dengan penuh cinta dan kebahagiaan,<br>
+        kami mengundang Bapak/Ibu/Saudara/i<br>
+        untuk menghadiri hari bahagia kami
+    </p>
+
+    <p>
+        📅 <strong>20 April 2026</strong><br>
+        📍 <strong>Gedung Bahagia Selamanya</strong>
+    </p>
+
+    <button onclick="alert('Kami menantikan kehadiran Anda 🤍')">
+        🤍 Buka Undangan
+    </button>
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '🤍';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (14 + Math.random() * 10) + 'px';
+    heart.style.animationDuration = (4 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
